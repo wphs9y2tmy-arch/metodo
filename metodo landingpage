@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Método RECUPERA+</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f6f3ee; color:#333; }
+    a { text-decoration:none; }
+
+    section { padding: 60px 20px; text-align: center; }
+    h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    h2 { font-size: 2rem; margin-bottom: 20px; }
+    h3 { font-size: 1.5rem; margin-bottom: 15px; }
+    p { margin-bottom: 20px; line-height: 1.6; }
+    
+    .btn { display:inline-block; padding:15px 30px; border-radius:25px; background:#000; color:#fff; font-weight:bold; margin:5px; transition: 0.3s; }
+    .btn:hover { opacity:0.9; }
+    .btn-outline { background:transparent; border:2px solid #000; color:#000; }
+    
+    .cards { display:flex; flex-wrap: wrap; justify-content: center; gap:20px; margin-top:30px; }
+    .card { background:#fff; padding:20px; border-radius:20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width:250px; }
+    .card img { width:100%; border-radius:15px; margin-bottom:15px; }
+
+    .section-dark { background:#1f2933; color:#fff; }
+    .section-dark .card { background:#2c3a47; color:#fff; }
+    .section-yellow { background:#d4af37; color:#000; }
+    
+    /* Responsivo simples */
+    @media(max-width:768px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+      .cards { flex-direction: column; align-items:center; }
+      .card { width:90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>MÉTODO RECUPERA+</h1>
+    <p>Saia das dívidas com método</p>
+    <p>Um sistema prático para eliminar dívidas, organizar sua vida financeira e recuperar o controle do dinheiro — mesmo começando do zero.</p>
+    <a href="#" class="btn">Comprar eBook – R$ 49,90</a>
+    <a href="#" class="btn btn-outline">Livro + eBook – R$ 89,90</a>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section>
+    <h2>Benefícios do Método</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+1" alt="Benefício 1">
+        Eliminar juros abusivos
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+2" alt="Benefício 2">
+        Negociar dívidas com estratégia
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+3" alt="Benefício 3">
+        Reconstruir crédito e score
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+4" alt="Benefício 4">
+        Criar reserva de emergência
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+5" alt="Benefício 5">
+        Plano acelerado de quitação
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Benefício+6" alt="Benefício 6">
+        Investir com segurança
+      </div>
+    </div>
+  </section>
+
+  <!-- O MÉTODO -->
+  <section>
+    <h2>O que é o Método RECUPERA+</h2>
+    <p>O RECUPERA+ é um método estruturado em 9 etapas práticas que ensinam exatamente o que fazer para sair das dívidas, passo a passo, sem promessas milagrosas.</p>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="section-dark">
+    <h2>Escolha sua versão</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=eBook+Digital" alt="eBook Digital">
+        <h3>eBook Digital</h3>
+        <p>PDF completo – acesso imediato</p>
+        <p><strong>R$ 49,90</strong></p>
+        <a href="#" class="btn">Comprar Agora</a>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Livro+eBook" alt="Livro + eBook">
+        <h3>Livro + eBook</h3>
+        <p>Livro físico + PDF</p>
+        <p><strong>R$ 89,90</strong></p>
+        <a href="#" class="btn">Comprar Agora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTOR -->
+  <section>
+    <h2>Sobre o Autor</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x250?text=Autor" alt="Autor">
+        Elton John Ribeiro é educador financeiro e criador do Método RECUPERA+, desenvolvido para ajudar pessoas comuns a retomarem o controle financeiro com disciplina e estratégia.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section-yellow">
+    <h2>Não é mágica. É método.</h2>
+    <a href="#" class="btn">Começar Agora</a>
+  </section>
+
+</body>
+</html>
